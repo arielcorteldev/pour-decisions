@@ -1,17 +1,24 @@
 import express from 'express';
 import axios from 'axios';
 import expressEjsLayouts from 'express-ejs-layouts';
+import { fileURLToPath } from 'url';
+import path from 'path';
+
+const __dirname = path.dirname(fileURLToPath(import.meta.url));
 
 const app = express();
 const port = 3000;
 
-app.use(express.static("public"));
+app.use(express.static(path.join(__dirname, "public")));
 app.use(express.urlencoded({ extended: true }));
+app.set("view engine", "ejs");
+app.set("views", path.join(__dirname, "views"));
 app.use(expressEjsLayouts);
-app.set('layout', 'layouts/main.ejs');
+app.set('layout', 'layouts/main');
+
 
 app.get("/", (req, res) => {
-    res.render("index.ejs");
+    res.render("index");
 })
 
 app.get("/pour", async (req, res) => {
@@ -27,7 +34,7 @@ app.get("/pour", async (req, res) => {
             }
         }
         // console.log(cocktail);
-        res.render("cocktail.ejs", { cocktail, ingredients });
+        res.render("cocktail", { cocktail, ingredients });
     } catch (error) {
         res.status(500);
         console.error("Failed to make request:", error.response.data);
