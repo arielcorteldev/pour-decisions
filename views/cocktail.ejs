@@ -1,0 +1,16 @@
+
+<div class="random-cocktail">
+    <img src="<%= cocktail.strDrinkThumb %> " alt="<%= cocktail.strDrink %> ">
+    <h1 class="cocktail-name"><%= cocktail.strDrink %> </h1>
+    <p class="instructions"><strong>Instructions: </strong><%= cocktail.strInstructions %> </p>
+    <strong>Ingredients: </strong>
+    <ul class="ingredients">
+        <% ingredients.forEach(item => { %>
+            <li>
+            <%= item.measure %> of <%= item.ingredient %>  
+            </li>
+        <% }) %>
+    </ul>
+</div>
+
+<button id="pourBtn" class="btn" onclick="window.location.href='/pour'">Another Round</button>

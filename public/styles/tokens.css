@@ -1,0 +1,269 @@
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,100..1000&family=Playfair+Display:wght@400..900&display=swap");
+
+:root {
+  /* Spacing Scale (16px base) */
+  --spacing-4: 4px; /* 0.25rem */
+  --spacing-8: 8px; /* 0.5rem */
+  --spacing-12: 12px; /* 0.75rem */
+  --spacing-16: 16px; /* 1rem */
+  --spacing-24: 24px; /* 1.5rem */
+  --spacing-32: 32px; /* 2rem */
+  --spacing-48: 48px; /* 3rem */
+  --spacing-64: 64px; /* 4rem */
+  --spacing-96: 96px; /* 6rem */
+  --spacing-128: 128px; /* 8rem */
+  --spacing-192: 192px; /* 12rem */
+  --spacing-256: 256px; /* 16rem */
+  --spacing-384: 384px; /* 24rem */
+  --spacing-512: 512px; /* 32rem */
+  --spacing-640: 640px; /* 40rem */
+  --spacing-768: 768px; /* 48rem */
+
+  /* Base Type Scale (numbered) */
+  --font-size-12: 12px; /* 0.75rem */
+  --font-size-14: 14px; /* 0.875rem */
+  --font-size-16: 16px; /* 1rem */
+  --font-size-18: 18px; /* 1.125rem */
+  --font-size-20: 20px; /* 1.25rem */
+  --font-size-24: 24px; /* 1.5rem */
+  --font-size-30: 30px; /* 1.875rem */
+  --font-size-36: 36px; /* 2.25rem */
+  --font-size-48: 48px; /* 3rem */
+  --font-size-60: 60px; /* 3.75rem */
+  --font-size-72: 72px; /* 4.5rem */
+
+  /* Font Families */
+  --font-body: "DM Sans", sans-serif;
+  --font-heading: "Playfair Display", serif;
+
+  /* Mobile Sizes (Default - Mobile First) */
+  --font-size-h1-mobile: var(--font-size-48); /* 48px */
+  --font-size-h2-mobile: var(--font-size-36); /* 36px */
+  --font-size-h3-mobile: var(--font-size-30); /* 30px */
+  --font-size-h4-mobile: var(--font-size-24); /* 24px */
+  --font-size-h5-mobile: var(--font-size-20); /* 20px */
+  --font-size-h6-mobile: var(--font-size-18); /* 18px */
+
+  /* Desktop Sizes */
+  --font-size-h1-desktop: var(--font-size-72); /* 72px */
+  --font-size-h2-desktop: var(--font-size-60); /* 60px */
+  --font-size-h3-desktop: var(--font-size-48); /* 48px */
+  --font-size-h4-desktop: var(--font-size-36); /* 36px */
+  --font-size-h5-desktop: var(--font-size-30); /* 30px */
+  --font-size-h6-desktop: var(--font-size-24); /* 24px */
+
+  /* Body Text Sizes (same on mobile/desktop usually) */
+  --font-size-body: var(--font-size-16); /* 16px */
+  --font-size-body-xs: var(--font-size-12); /* 12px */
+  --font-size-body-sm: var(--font-size-14); /* 14px */
+  --font-size-body-md: var(--font-size-18); /* 18px */
+  --font-size-body-lg: var(--font-size-20); /* 20px */
+
+  /* Font Weights */
+  --font-weight-400: 400;
+  --font-weight-500: 500;
+  --font-weight-600: 600;
+  --font-weight-700: 700;
+
+  /* Line Heights */
+  --line-height-tight: 1.2;
+  --line-height-normal: 1.5;
+  --line-height-relaxed: 1.75;
+
+  /* Brand Colors */
+
+  /* Primary */
+  --color-primary-900: #1E0202;
+  --color-primary-800: #260304;
+  --color-primary-700: #370607;
+  --color-primary-600: #490A0C;
+  --color-primary-500: #5B0F12;
+  --color-primary-400: #743330;
+  --color-primary-300: #8C534F;
+  --color-primary-200: #A47470;
+  --color-primary-100: #BB9592;
+
+  /* Secondary */
+  --color-secondary-900: #4C3902;
+  --color-secondary-800: #745704;
+  --color-secondary-700: #9D7808;
+  --color-secondary-600: #C99A0E;
+  --color-secondary-500: #F7BE14;
+  --color-secondary-400: #F8C852;
+  --color-secondary-300: #FAD276;
+  --color-secondary-200: #FBDB95;
+  --color-secondary-100: #FCE4B1;
+
+  /* Neutrals */
+  --color-neutral-900: #222121;
+  --color-neutral-800: #373636;
+  --color-neutral-700: #373636;
+  --color-neutral-600: #636363;
+  --color-neutral-500: #7b7b7b;
+  --color-neutral-400: #949494;
+  --color-neutral-300: #aeaeae;
+  --color-neutral-200: #c8c8c8;
+  --color-neutral-100: #e3e3e3;
+
+  /* Accents */
+  --color-accent-red-950: #460809;
+  --color-accent-red-900: #82181a;
+  --color-accent-red-800: #9f0712;
+  --color-accent-red-700: #c10007;
+  --color-accent-red-600: #e7000b;
+  --color-accent-red-500: #fb2c36;
+  --color-accent-red-400: #ff6467;
+  --color-accent-red-300: #ffa2a2;
+  --color-accent-red-200: #ffc9c9;
+  --color-accent-red-100: #ffe2e2;
+  --color-accent-red-50: #fef2f2;
+
+  --color-accent-green-950: #032e15;
+  --color-accent-green-900: #0d542b;
+  --color-accent-green-800: #016630;
+  --color-accent-green-700: #008236;
+  --color-accent-green-600: #00a63e;
+  --color-accent-green-500: #00c950;
+  --color-accent-green-400: #05df72;
+  --color-accent-green-300: #7bf1a8;
+  --color-accent-green-200: #b9f8cf;
+  --color-accent-green-100: #dcfce7;
+  --color-accent-green-50: #f0fdf4;
+
+  --color-accent-yellow-950: #461901;
+  --color-accent-yellow-900: #7b3306;
+  --color-accent-yellow-800: #973c00;
+  --color-accent-yellow-700: #bb4d00;
+  --color-accent-yellow-600: #e17100;
+  --color-accent-yellow-500: #fe9a00;
+  --color-accent-yellow-400: #ffb900;
+  --color-accent-yellow-300: #ffd230;
+  --color-accent-yellow-200: #fee685;
+  --color-accent-yellow-100: #fef3c6;
+  --color-accent-yellow-50: #fffbeb;
+
+  --color-accent-pink-950: #4e0055;
+  --color-accent-pink-900: #75117e;
+  --color-accent-pink-800: #8c0e9a;
+  --color-accent-pink-700: #a90ebd;
+  --color-accent-pink-600: #ce1fea;
+  --color-accent-pink-500: #df36ff;
+  --color-accent-pink-400: #ed6dff;
+  --color-accent-pink-300: #f2a3ff;
+  --color-accent-pink-200: #f7ccff;
+  --color-accent-pink-100: #fae6ff;
+  --color-accent-pink-50: #fef3ff;
+
+  /* ==================== */
+  /* SEMANTIC ALIASES     */
+  /* (Use these in code)  */
+  /* ==================== */
+
+  /* States */
+  --color-error: var(--color-accent-red-500);
+  --color-success: var(--color-accent-green-500);
+
+  /* SHADOWS */
+  /* 
+    SHADOW SCALE REFERENCE:
+    --shadow-xs:  Subtle, barely visible (hover states, input focus)
+    --shadow-sm:  Light elevation (buttons, small cards)
+    --shadow-md:  Medium elevation (cards, panels) ← DEFAULT
+    --shadow-lg:  High elevation (dropdowns, popovers)
+    --shadow-xl:  Highest elevation (modals, dialogs)
+  */
+
+  /* Base Shadows */
+  --shadow-xs: 0 1px 3px rgba(0, 0, 0, 0.2);
+  --shadow-sm: 0 4px 6px rgba(0, 0, 0, 0.25);
+  --shadow-md: 0 5px 15px rgba(0, 0, 0, 0.3);
+  --shadow-lg: 0 10px 24px rgba(0, 0, 0, 0.3);
+  --shadow-xl: 0 15px 35px rgba(0, 0, 0, 0.3);
+
+  /* Border Radius */
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 24px;
+
+  /* Transitions */
+  --duration-fast: 150ms;
+  --duration-normal: 300ms;
+  --duration-slow: 500ms;
+
+  /* ==================== */
+  /* LIGHT MODE (DEFAULT) */
+  /* ==================== */
+
+  --color-bg: var(--color-primary-white);
+  --color-bg-invert: var(--color-primary-900);
+  --color-text: var(--color-primary-900);
+  --color-text-invert: var(--color-primary-white);
+  --color-text-secondary: var(--color-primary-700);
+  --color-text-tertiary: var(--color-primary-500);
+
+  /* Button colors light mode */
+  --btn-focus-color: var(--color-primary-900);
+  --btn-primary-bg: var(--color-primary-900);
+  --btn-primary-text: var(--color-primary-white);
+  --btn-primary-bg-hover: var(--color-primary-black);
+
+  --btn-secondary-bg: var(--color-primary-100);
+  --btn-secondary-text: var(--color-primary-900);
+  --btn-secondary-border: 1px solid var(--color-primary-900);
+  --btn-secondary-bg-hover: var(--color-primary-white);
+
+  --btn-tertiary-bg: transparent;
+  --btn-teritary-text: var(--color-primary-900);
+}
+
+/* ==================== */
+/* DARK MODE            */
+/* ==================== */
+
+:root.dark-mode {
+  --color-bg: var(--color-primary-900);
+  --color-bg-invert: var(--color-primary-white);
+  --color-text: var(--color-primary-white);
+  --color-text-invert: var(--color-primary-900);
+  --color-text-secondary: var(--color-primary-300);
+  --color-text-tertiary: var(--color-primary-200);
+
+  /* Button colors dark mode */
+  --btn-focus-color: var(--color-primary-white);
+  --btn-primary-bg: var(--color-primary-100);
+  --btn-primary-text: var(--color-primary-900);
+  --btn-primary-bg-hover: var(--color-primary-white);
+
+  --btn-secondary-bg: var(--color-primary-900);
+  --btn-secondary-text: var(--color-primary-white);
+  --btn-secondary-border: 1px solid var(--color-primary-white);
+  --btn-secondary-bg-hover: var(--color-primary-white);
+
+  --btn-tertiary-bg: transparent;
+  --btn-teritary-text: var(--color-primary-white);
+}
+
+/* Dark Mode - System Preference (only if no manual override) */
+@media (prefers-color-scheme: dark) {
+  :root:not(.light-mode):not(.dark-mode) {
+    --color-bg: var(--color-primary-900);
+    --color-bg-invert: var(--color-primary-white);
+    --color-text: var(--color-primary-white);
+    --color-text-invert: var(--color-primary-900);
+    --color-text-secondary: var(--color-primary-300);
+    --color-text-tertiary: var(--color-primary-200);
+
+    /* Button colors dark mode */
+    --btn-focus-color: var(--color-primary-white);
+    --btn-primary-bg: var(--color-primary-100);
+    --btn-primary-text: var(--color-primary-900);
+    --btn-primary-bg-hover: var(--color-primary-white);
+
+    --btn-secondary-bg: var(--color-primary-900);
+    --btn-secondary-text: var(--color-primary-white);
+    --btn-secondary-border: 1px solid var(--color-primary-white);
+
+    --btn-tertiary-bg: transparent;
+    --btn-teritary-text: var(--color-primary-white);
+  }
+}
